@@ -1,0 +1,39 @@
+---
+description: Guidelines for using shadcn/ui components
+---
+
+# shadcn/ui Component Usage
+
+## Configuration
+
+- Configuration is stored in [components.json](mdc:components.json)
+- Style: "new-york"
+- Base color: "neutral" 
+- CSS variables enabled
+- Icons: Lucide React
+
+## Card Components
+
+The project uses shadcn/ui Card components from [components/ui/card.tsx](mdc:components/ui/card.tsx):
+
+- `Card` - Main container
+- `CardHeader` - Header section with title and description
+- `CardTitle` - Card title
+- `CardDescription` - Card description text
+- `CardContent` - Main content area
+- `CardFooter` - Footer section
+- `CardAction` - Action buttons area
+
+## Adding New Components
+
+Use the CLI to add components:
+```bash
+npx shadcn@latest add [component-name] --yes
+```
+
+## Best Practices
+
+- Always import components from `@/components/ui/`
+- Use semantic HTML structure with Card components
+- Apply responsive classes for different screen sizes
+- Use the `className` prop for custom styling with `cn()` utility

@@ -1,0 +1,25 @@
+---
+globs: *.tsx,*.ts
+---
+
+# React & Next.js Guidelines
+
+## Component Patterns
+
+- Use arrow function syntax for components: `const ComponentName = () => {}`
+- Export as default: `export default ComponentName;`
+- Use TypeScript for all components
+- Prefer Server Components (SSR) unless client interactivity is needed
+
+## Imports
+
+- Use absolute imports with `@/` prefix (configured in tsconfig.json)
+- Import shadcn/ui components from `@/components/ui/`
+- Import constants from `@/lib/constants`
+- Import utilities from `@/lib/utils`
+
+## Styling
+
+- Use Tailwind CSS for all styling
+- Use the `cn()` utility from `@/lib/utils` for conditional classes
+- Follow responsive design patterns: `grid-cols-1 sm:grid-cols-2 lg:grid-cols-4`

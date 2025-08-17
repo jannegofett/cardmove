@@ -1,0 +1,26 @@
+---
+alwaysApply: true
+---
+
+# CardMove Project Structure
+
+This is a Next.js 15 project with App Router using shadcn/ui components and Tailwind CSS.
+
+## Key Files and Directories
+
+- [app/page.tsx](mdc:app/page.tsx) - Main homepage with card grid layout
+- [app/layout.tsx](mdc:app/layout.tsx) - Root layout component
+- [app/globals.css](mdc:app/globals.css) - Global styles and Tailwind CSS
+- [components/ui/](mdc:components/ui/) - shadcn/ui components
+- [lib/constants.ts](mdc:lib/constants.ts) - Application constants and data
+- [lib/utils.ts](mdc:lib/utils.ts) - Utility functions (includes cn helper)
+- [components.json](mdc:components.json) - shadcn/ui configuration
+
+## Architecture Guidelines
+
+- Use Server-Side Rendering (SSR) by default
+- Components should use arrow function syntax
+- Constants and data should be stored in [lib/constants.ts](mdc:lib/constants.ts)
+- UI components from shadcn/ui are located in `components/ui/`
+- Use TypeScript for all files
+- Follow the existing 4-column responsive grid pattern for card layouts
